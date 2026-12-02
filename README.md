@@ -42,11 +42,11 @@ New things ship here first. A ⭐ on anything above tells me what to build more 
 
 #### 👷 Recent contributions
 
-- [getyak/agentroom](https://github.com/getyak/agentroom) - Your agents, under one roof. A local-first Mac inbox with a personal guide to connect the assistants and tools already on your computer. (today)
-- [cubxxw/RemoteAI-Nomads](https://github.com/cubxxw/RemoteAI-Nomads) - 这个月去哪里最合适？ 帮中文远程工作者选城市：可调权重排行、联动地图、消费参考 &amp; 数字游民 / 全球旅居 / 生活 (today)
+- [getyak/agentroom](https://github.com/getyak/agentroom) - Your agents, under one roof. A local-first Mac inbox with a personal guide to connect the assistants and tools already on your computer. (1 day ago)
 - [cubxxw/cubxxw](https://github.com/cubxxw/cubxxw) - Building AI products solo while traveling the world · Core contributor @openimsdk · Voice AI &amp; Agents · cubxxw.com (1 day ago)
-- [cubxxw/blog](https://github.com/cubxxw/blog) - cubxxw 的个人博客！！！写一些关于 AI、Agent、技术、产品、营销、一些生活思考，个人成长类的精文 (2 days ago)
-- [getyak/cct](https://github.com/getyak/cct) - Local-first Claude Code conversation tracker—automatically capture, search, and analyze coding sessions. (5 days ago)
+- [cubxxw/RemoteAI-Nomads](https://github.com/cubxxw/RemoteAI-Nomads) - 这个月去哪里最合适？ 帮中文远程工作者选城市：可调权重排行、联动地图、消费参考 &amp; 数字游民 / 全球旅居 / 生活 (1 day ago)
+- [cubxxw/blog](https://github.com/cubxxw/blog) - cubxxw 的个人博客！！！写一些关于 AI、Agent、技术、产品、营销、一些生活思考，个人成长类的精文 (3 days ago)
+- [getyak/cct](https://github.com/getyak/cct) - Local-first Claude Code conversation tracker—automatically capture, search, and analyze coding sessions. (6 days ago)
 
 ## ✍️ Recent Writing
 
@@ -70,7 +70,7 @@ A new set of [thought notes](https://cubxxw.com/growth/) lands every month, alon
 
 
 📌 **[Inside Muse: Memory, Goals, Scheduling, and Subagents](https://cubxxw.com/ai-agent/posts/muse-personal-agent-architecture/)**
-<sub>🕐 4 days ago</sub>
+<sub>🕐 5 days ago</sub>
 
 
 📌 **[Agent Eval in Practice: Building an Evaluation Suite from One Unrequested Refund](https://cubxxw.com/ai-agent/posts/agent-eval-from-failures/)**
@@ -94,7 +94,7 @@ A new set of [thought notes](https://cubxxw.com/growth/) lands every month, alon
 
 
 📌 **[Muse Personal Agent 架构拆解：Memory、Goal、Subagent 与调度](https://cubxxw.com/zh/ai-agent/posts/muse-personal-agent-architecture/)**
-<sub>🕐 4 days ago</sub>
+<sub>🕐 5 days ago</sub>
 
 
 📌 **[Agent 评测怎么做：从一次『没人要求』的退款说起](https://cubxxw.com/zh/ai-agent/posts/agent-eval-from-failures/)**
