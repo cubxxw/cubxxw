@@ -1,104 +1,54 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Xinwei%20Xiong&fontSize=64&fontColor=fff&animation=twinkling&fontAlignY=38&desc=AI%20Builder%20·%20Open%20Source%20·%20Digital%20Nomad&descSize=20&descAlignY=62&descAlign=50" width="100%" alt="Xinwei Xiong (cubxxw) — AI Builder, Open Source Contributor, Digital Nomad"/>
-</p>
+# Xinwei Xiong · 熊鑫伟
 
-<p align="center">
-  <a href="https://cubxxw.com" title="Blog — cubxxw.com"><img src="https://img.shields.io/badge/Blog-cubxxw.com-2ea44f?style=flat-square&logo=rss&logoColor=white" alt="Blog: cubxxw.com"/></a>
-  <a href="https://x.com/cubxxw" title="X / Twitter"><img src="https://img.shields.io/badge/X-%40cubxxw-000000?style=flat-square&logo=x&logoColor=white" alt="X (Twitter): @cubxxw"/></a>
-  <a href="https://github.com/cubxxw?tab=followers" title="GitHub followers"><img src="https://img.shields.io/github/followers/cubxxw?style=flat-square&color=58A6FF&label=Followers" alt="GitHub followers"/></a>
-  <img src="https://img.shields.io/github/last-commit/cubxxw/cubxxw?style=flat-square&color=58A6FF&label=Last+Active" alt="Last active"/>
-</p>
+I’m **cubxxw**. I build AI tools for working with agents, keeping track of what matters, and making everyday decisions. My background is in open-source messaging and cloud infrastructure. I write about the engineering behind these projects, and about life on the road.
 
-**Xinwei Xiong** (熊鑫伟, aka **cubxxw**, b. 2001) is an AI product builder and open-source contributor from China, running a **one-person company** while traveling the world as a digital nomad. He is a core contributor to [OpenIM](https://github.com/openimsdk/open-im-server) and a contributor to [Sealos](https://github.com/labring/sealos), and writes about AI agents, engineering, and intentional living at [cubxxw.com](https://cubxxw.com).
+我做 AI Agent、个人记忆和旅行工具，也用中英文记录产品实践与旅居生活。
 
-> 🌟 *You never lose — either you win, or you learn.*
+[Writing](https://cubxxw.com/) · [中文博客](https://cubxxw.com/zh/) · [Product Lab](https://cubxxw.com/projects/) · [Field notes](https://cubxxw.com/travel/)
 
-## 👋 About
+## Featured projects
 
-- 🔭 Building AI products solo — Voice AI, AI agents, and tools for independent people (see below)
-- 🌍 I love living around the world — observing it with curiosity, documenting my journey, and taking on long-distance treks ([follow along on Polarsteps](https://www.polarsteps.com/cubxxw))
-- 🧰 Go · Python · TypeScript · Kubernetes · Cloud Native · LLM & Agent frameworks
-- ✍️ Essays on AI agents, engineering, and personal growth — bilingual at [cubxxw.com](https://cubxxw.com)
-- 💡 Operating belief: **AI + Human = Superhuman**
+1. **[AgentRoom](https://github.com/getyak/agentroom)** — A local-first workspace for Codex, Claude Code, and Pi. Keep conversations in one place and review tool actions that require approval. [Apple Silicon Mac alpha](https://github.com/getyak/agentroom/releases)
+2. **[Tormie](https://tormie.com/)** — Capture thoughts as voice notes, text, or photos, then ask questions across what you saved. Answers link back to your original notes so you can check the source. [Request TestFlight access](https://tormie.com/#testflight)
+3. **[Roamorrow](https://roamorrow.com/)** — A map for solo travelers who want something to do nearby. Pick a concrete experience and see the place, suggested timing, sources, and directions. [Open-source edition](https://github.com/getyak/roamorrow-open-source)
+4. **[Leafhour](https://leafhour.com/)** — A reading room that takes you back to the sentence where you stopped. Read the original beside literal and interpretive translations, and keep questions and notes with the passage. [Source](https://github.com/getyak/leafhour)
 
-## 🛠️ Building Now
+## More projects
 
-Everything below is built in public — the wins and the dead ends both get written up on [the blog](https://cubxxw.com/projects/).
+5. **[IMStage](https://imstage.org/?lang=en)** — Create fictional chat scenes for non-commercial testing, teaching, and AI evaluation. Edit messages and participants, then export labeled PNGs or editable JSON. [Source](https://github.com/kubbot/imstage)
+6. **[Telepace](https://github.com/getyak/telepace-next)** — Turn a production failure or an expert correction into a replayable AI evaluation case, with a scoring rubric, traceable evidence, and a versioned release gate. In development.
+7. **[Relay / Vantage](https://github.com/getyak/apply-agent)** — Relay is the open-source system behind Vantage, a job-search workspace that matches roles to career evidence and prepares applications and interviews. You review the facts and submit applications yourself.
+8. **[DayPage](https://github.com/getyak/daypage)** — A local Markdown notebook for iPhone. Keep notes as files, connect your own AI provider, and chat with your notes.
+9. **[capri](https://gettalentsignal.com/#personal-agent-demo)** — A personal agent concept for remembering people and unfinished commitments. The public synthetic demo shows how to review context from a chat screenshot and choose what to keep.
+10. **[RemoteAI-Nomads](https://roamorrow.com/nomads/)** — A city guide for Chinese-speaking remote workers. Adjust what matters to you and compare ranked cities, a linked map, and cost estimates. [Source](https://github.com/cubxxw/RemoteAI-Nomads)
+11. **[Agent Kit](https://github.com/cubxxw/agent-kit)** — Install and sync a versioned set of agent skills across tools such as Codex, Claude Code, OpenCode, and Pi.
+12. **[Agent Diff Guard](https://github.com/cubxxw/agent-diff-guard)** — Flag CI edits, changes to secret-handling files, deleted tests, and changes outside an agent’s assignment before merge.
+13. **[StripSearch](https://github.com/getyak/StripSearch)** — A research prototype for tracing public information about a person to specific accounts and source material, with a record of the research actions.
+14. **[CCT](https://github.com/getyak/cct)** — Capture, search, and analyze Claude Code conversations locally so you can find earlier sessions and decisions.
+15. **[Rumu · 入木](https://github.com/getyak/rumu)** — A reading and annotation prototype for classical texts. Explore a book’s history and read passages of the *Dao De Jing* and the *Diamond Sutra*.
+16. **[FitCoach](https://github.com/getyak/FitCoach)** — An iPhone training log for personal coaches. Resume a client’s last workout, record each set, and track remaining sessions.
 
-| Product | What it is |
-|---|---|
-| **[Telepace](https://github.com/telepace)** | Customer-research infrastructure powered by Voice AI + Agents |
-| **[Apply Agent](https://github.com/getyak/apply-agent)** | An open, client-side AI job-search copilot — discover → tailor → apply → interview prep → track |
-| **[Solo Compass](https://github.com/getyak/solo-compass)** | A living map for solo travelers — map-first, experience-as-unit, AI-curated |
-| **[DayPage](https://github.com/getyak/daypage)** | A daily page for reflection — one day, one page |
+## Open source and learning resources
 
-New things ship here first. A ⭐ on anything above tells me what to build more of.
+- [OpenIM](https://github.com/openimsdk/open-im-server) — Core contributor to a Go-based instant messaging platform.
+- [Sealos](https://github.com/labring/sealos) — Contributor to a Kubernetes-based cloud platform.
+- [CS, Cloud Native & Blockchain](https://github.com/cubxxw/awesome-cs-cloudnative-blockchain) — My learning notes and roadmaps for computer science, Go, cloud infrastructure, and blockchain.
+- [Personal Agent Practices](https://github.com/cubxxw/awesome-personal-agent-practices) — A bilingual collection of personal-agent projects, workflows, and research.
 
-## 🌐 Open Source
+## Recent writing
 
-- **[openimsdk/open-im-server](https://github.com/openimsdk/open-im-server)** — open-source instant messaging platform for enterprises (Go). *Core contributor.* ![Stars](https://img.shields.io/github/stars/openimsdk/open-im-server?style=flat-square&color=yellow)
-- **[labring/sealos](https://github.com/labring/sealos)** — cloud operating system for managing cloud-native applications. *Contributor.* ![Stars](https://img.shields.io/github/stars/labring/sealos?style=flat-square&color=yellow)
-- **[cubxxw/awesome-cs-cloudnative-blockchain](https://github.com/cubxxw/awesome-cs-cloudnative-blockchain)** — CS, Cloud Native & Blockchain learning path and notes. ![Stars](https://img.shields.io/github/stars/cubxxw/awesome-cs-cloudnative-blockchain?style=flat-square&color=yellow)
+[AI agents](https://cubxxw.com/ai-agent/) · [Engineering](https://cubxxw.com/engineering/) · [Monthly notes](https://cubxxw.com/growth/) · [English RSS](https://cubxxw.com/index.xml) · [中文 RSS](https://cubxxw.com/zh/index.xml)
 
-#### 👷 Recent contributions
-{{range recentContributions 5}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
+### English
+{{range rss "https://cubxxw.com/index.xml" 3}}
+- [{{.Title}}]({{.URL}})
 {{- end}}
 
-## ✍️ Recent Writing
+### 中文
+{{range rss "https://cubxxw.com/zh/index.xml" 3}}
+- [{{.Title}}]({{.URL}})
+{{- end}}
 
-A new set of [thought notes](https://cubxxw.com/growth/) lands every month, alongside deep-dives on [AI agents](https://cubxxw.com/ai-agent/) and [engineering](https://cubxxw.com/engineering/), plus [field notes from the road](https://cubxxw.com/travel/) — every essay in English and 中文.
+## Find me
 
-**Start here →** [Wandering & Growing: the 2025–2026 annual review](https://cubxxw.com/growth/posts/2025-annual-review/)
-
-<p align="center">
-  <a href="https://cubxxw.com/index.xml"><img src="https://img.shields.io/badge/RSS-English-orange?style=flat-square&logo=rss&logoColor=white" alt="RSS feed (English)"/></a>
-  &nbsp;
-  <a href="https://cubxxw.com/zh/index.xml"><img src="https://img.shields.io/badge/RSS-中文-red?style=flat-square&logo=rss&logoColor=white" alt="RSS feed (中文)"/></a>
-</p>
-
-<table width="100%">
-<tr>
-<th width="50%" align="left">🌐 English</th>
-<th width="50%" align="left">🌏 中文</th>
-</tr>
-<tr>
-<td valign="top">
-
-{{range rss "https://cubxxw.com/index.xml" 5}}
-📌 **[{{.Title}}]({{.URL}})**
-<sub>🕐 {{humanize .PublishedAt}}</sub>
-
-{{ end}}
-</td>
-<td valign="top">
-
-{{range rss "https://cubxxw.com/zh/index.xml" 5}}
-📌 **[{{.Title}}]({{.URL}})**
-<sub>🕐 {{humanize .PublishedAt}}</sub>
-
-{{ end}}
-</td>
-</tr>
-</table>
-
-## 📊 GitHub Activity
-
-<p align="center">
-	<img src="https://github-readme-stats-fast.vercel.app/api?username=cubxxw&theme=dracula&show_icons=true" alt="GitHub stats for cubxxw" width="400" />
-	<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cubxxw&layout=compact&theme=dracula" alt="Top languages: Go, Python, TypeScript" width="305" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cubxxw&theme=dracula&bg_color=1a1b27&color=58a6ff&line=58a6ff&point=f8f8f2&area=true&hide_border=true" width="100%" alt="Contribution activity graph for cubxxw"/>
-</p>
-
-## 🤝 Connect
-
-[Blog](https://cubxxw.com) · [X / Twitter](https://x.com/cubxxw) · [LinkedIn](https://www.linkedin.com/in/cubxxw) · [知乎](https://www.zhihu.com/people/3293172751) · [Bilibili](https://space.bilibili.com/1233089591) · [YouTube](https://www.youtube.com/channel/UCd3qbRbMwYlh5uKneo_2m_w) · [Polarsteps](https://www.polarsteps.com/cubxxw) · [Email](mailto:3293172751nss@gmail.com)
-
-**Telepace is hiring** — AI engineers, interns, and designers who want to build at the edge of Voice AI and agents. Say hi: [3293172751nss@gmail.com](mailto:3293172751nss@gmail.com)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt=""/>
-</p>
+[X](https://x.com/cubxxw) · [LinkedIn](https://www.linkedin.com/in/cubxxw) · [知乎](https://www.zhihu.com/people/3293172751) · [Bilibili](https://space.bilibili.com/1233089591) · [YouTube](https://www.youtube.com/channel/UCd3qbRbMwYlh5uKneo_2m_w) · [Polarsteps](https://www.polarsteps.com/cubxxw) · [Email](mailto:3293172751nss@gmail.com)
