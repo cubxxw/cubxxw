@@ -47,9 +47,9 @@ I’m **cubxxw**. I build AI tools for working with agents, keeping track of wha
 
 ### 中文
 
+- [2026 年度总结：山顶与湖面](https://cubxxw.com/zh/growth/posts/2026-annual-review/)
 - [Muse Personal Agent 架构拆解：Memory、Goal、Subagent 与调度](https://cubxxw.com/zh/ai-agent/posts/muse-personal-agent-architecture/)
 - [Agent 评测怎么做：从一次『没人要求』的退款说起](https://cubxxw.com/zh/ai-agent/posts/agent-eval-from-failures/)
-- [模型越来越聪明，然后呢？](https://cubxxw.com/zh/ai-agent/posts/ai-models-what-comes-next/)
 
 ## Find me
 
