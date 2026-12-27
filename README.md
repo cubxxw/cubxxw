@@ -41,9 +41,9 @@ I’m **cubxxw**. I build AI tools for working with agents, keeping track of wha
 
 ### English
 
+- [The Summit and the Lake — 2026 in Review](https://cubxxw.com/growth/posts/2026-annual-review/)
 - [Inside Muse: Memory, Goals, Scheduling, and Subagents](https://cubxxw.com/ai-agent/posts/muse-personal-agent-architecture/)
 - [Agent Eval in Practice: Building an Evaluation Suite from One Unrequested Refund](https://cubxxw.com/ai-agent/posts/agent-eval-from-failures/)
-- [AI Models Are Getting Smarter. What Comes Next?](https://cubxxw.com/ai-agent/posts/ai-models-what-comes-next/)
 
 ### 中文
 
