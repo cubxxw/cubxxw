@@ -41,15 +41,15 @@ I’m **cubxxw**. I build AI tools for working with agents, keeping track of wha
 
 ### English
 
+- [Claude Code and Codex Made Me Miss WeChat](https://cubxxw.com/ai-agent/posts/claude-code-codex-wechat/)
 - [The Summit and the Lake — 2026 in Review](https://cubxxw.com/growth/posts/2026-annual-review/)
 - [Inside Muse: Memory, Goals, Scheduling, and Subagents](https://cubxxw.com/ai-agent/posts/muse-personal-agent-architecture/)
-- [Agent Eval in Practice: Building an Evaluation Suite from One Unrequested Refund](https://cubxxw.com/ai-agent/posts/agent-eval-from-failures/)
 
 ### 中文
 
+- [用了 Claude Code 和 Codex 之后，我开始想念微信](https://cubxxw.com/zh/ai-agent/posts/claude-code-codex-wechat/)
 - [2026 年度总结：山顶与湖面](https://cubxxw.com/zh/growth/posts/2026-annual-review/)
 - [Muse Personal Agent 架构拆解：Memory、Goal、Subagent 与调度](https://cubxxw.com/zh/ai-agent/posts/muse-personal-agent-architecture/)
-- [Agent 评测怎么做：从一次『没人要求』的退款说起](https://cubxxw.com/zh/ai-agent/posts/agent-eval-from-failures/)
 
 ## Find me
 
